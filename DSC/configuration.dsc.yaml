@@ -35,3 +35,4 @@ properties:
         id: Microsoft.GDK.2303
         source: winget
   configurationVersion: 0.2.0
+  ConfiguartionCertificateVersion:1.6.0
